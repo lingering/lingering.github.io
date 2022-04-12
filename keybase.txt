@@ -1,0 +1,56 @@
+==================================================================
+https://keybase.io/faxingwang
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://lingering.github.io
+  * I am faxingwang (https://keybase.io/faxingwang) on keybase.
+  * I have a public key ASD78StCPJTX2ejQeuvgHReNMPodZWUpGJrhu5M1zzLZXAo
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "0120fbf12b423c94d7d9e8d07aebe01d178d30fa1d656529189ae1bb9335cf32d95c0a",
+      "host": "keybase.io",
+      "kid": "0120fbf12b423c94d7d9e8d07aebe01d178d30fa1d656529189ae1bb9335cf32d95c0a",
+      "uid": "b66075dd3f848dc38d979475970dd019",
+      "username": "faxingwang"
+    },
+    "merkle_root": {
+      "ctime": 1649753886,
+      "hash": "4ebe25a5d77b796ab1349245ea4cb4ef55d63b61e98d1eb20ec4130cc0689815f161143e423c418ad0bd54a9ceaa6de695015bc27f4275c99fea90c74936f583",
+      "hash_meta": "0f070c3e7f75a91473425b87d02e918768eb2b8bbfed83f036e43d049712880a",
+      "seqno": 22277686
+    },
+    "service": {
+      "entropy": "SZ2G00UbtVPVDTPtr8FPwOYF",
+      "hostname": "lingering.github.io",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 2
+  },
+  "client": {
+    "name": "keybase.io go client",
+    "version": "5.9.2"
+  },
+  "ctime": 1649753919,
+  "expire_in": 504576000,
+  "prev": "9be4cf5d84be963eba44f374b2505152188c0057617c1ed3a11de86de0eaafa4",
+  "seqno": 6,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEg+/ErQjyU19no0Hrr4B0XjTD6HWVlKRia4buTNc8y2VwKp3BheWxvYWTESpcCBsQgm+TPXYS+lj66RPN0slBRUhiMAFdhfB7ToR3obeDqr6TEICaw9ZkusgQ4XkHSaeufj4gS5U60Hg0UiSoIsMZRmA8aAgHCo3NpZ8RAyaF7AoIGBO69WXWte/8DOSowF7fwtz5HIqkSZfCGy2/hIrGzMFuIBZeSpJJJEYybwdGPEg+bEmy4XT6NAsHxDqhzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIPr0alijhA8uOvis9vmO6TREzIiz0WwP/pRcmYvKyS9Zo3RhZ80CAqd2ZXJzaW9uAQ==
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/faxingwang
+
+==================================================================
