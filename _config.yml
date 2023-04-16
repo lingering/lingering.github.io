@@ -99,14 +99,14 @@ service-worker: true
 # Friends
 friends: [
     {
-        title: "ohlinge",
-        href: "https://www.ohlinge.cn/"
+        title: "Zhiyuan",
+        href: "https://neo-outis.github.io"
     },{
-        title: "Kaumi",
-        href: "https://kamui741.github.io/"
+        title: "Lianglu",
+        href: "https://pa55er6y.com"
     },
     {
-        title: "S&P SoK papers",
-        href: "https://oaklandsok.github.io/"
+        title: "Our Research Group",
+        href: "https://brokenassumptions.org"
     }
 ]
