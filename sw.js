@@ -106,6 +106,10 @@ self.addEventListener('activate',  event => {
  *  void respondWith(Promise<Response> r);
  */
 self.addEventListener('fetch', event => {
+  // ACVT Mate Guided (/acvt-mate-guided/) manages its own files: let the network
+  // handle them so updates show up immediately and 15 MB of converter files are not cached here.
+  if (new URL(event.request.url).pathname.startsWith('/acvt-mate-guided/')) return;
+
   // logs for debugging
   console.log(`fetch ${event.request.url}`)
   //console.log(` - type: ${event.request.type}; destination: ${event.request.destination}`)
