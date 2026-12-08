@@ -616,7 +616,7 @@ const SECTIONS = [
 {key:'CC', check:'CONDITIONING_COMPONENTS_TESTED_CHECK', group:'rng', title:'Entropy conditioning components', std:'SP 800-90B', plain:'Vetted conditioning functions inside an entropy source.', blocks:[
   {t:'feat', key:'ui:cc_cbcmac', label:'AES-CBC-MAC', body:[
     {t:'pick', label:'Key sizes', req:true, opts:[['CONDITIONING_COMPONENTS_CBC_MAC_AES_128_TESTED','128'],['CONDITIONING_COMPONENTS_CBC_MAC_AES_192_TESTED','192'],['CONDITIONING_COMPONENTS_CBC_MAC_AES_256_TESTED','256']], def:['CONDITIONING_COMPONENTS_CBC_MAC_AES_256_TESTED']},
-    {t:'range', label:'Payload length (step fixed at 128)', ids:['CONDITIONING_COMPONENTS_CBC_MAC_PAYLOAD_LENGTH_MIN','CONDITIONING_COMPONENTS_CBC_MAC_PAYLOAD_LENGTH_MAX'], def:[128,4096], lo:128, hi:65535, mod:128, unit:'bits'}]},
+    {t:'range', label:'Payload length (step fixed at 128)', ids:['CONDITIONING_COMPONENTS_CBC_MAC_PAYLOAD_LENGTH_MIN','CONDITIONING_COMPONENTS_CBC_MAC_PAYLOAD_LENGTH_MAX'], def:[128,4096], lo:128, hi:65536, mod:128, unit:'bits', help:'NIST allows 128 to 65,536 bits, in multiples of 128 (whole AES blocks).'}]},
   {t:'feat', key:'ui:cc_bcdf', label:'Block_Cipher_df', body:[
     {t:'conv', when: () => true, text:'ACVP also needs Block_Cipher_df output lengths, which the form does not collect, so the acvpproxy converter blocks this option.'},
     {t:'pick', label:'Key sizes', req:true, opts:[['CONDITIONING_COMPONENTS_BLOCKCIPHER_KEYLENGTH_128_TESTED','128'],['CONDITIONING_COMPONENTS_BLOCKCIPHER_KEYLENGTH_192_TESTED','192'],['CONDITIONING_COMPONENTS_BLOCKCIPHER_KEYLENGTH_256_TESTED','256']], def:['CONDITIONING_COMPONENTS_BLOCKCIPHER_KEYLENGTH_256_TESTED']},
