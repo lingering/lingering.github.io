@@ -1647,7 +1647,7 @@ def run_web(text, target, split, sample):
     except (ValueError, OSError) as exc:
         return json.dumps({'ok': False, 'fatal': str(exc), 'errors': [], 'warnings': []})
 `;
-const CONV = {state:'idle', err:'', py:null, meta:null, ready:null, opts:{target:'demo', sample:false, split:false}, result:null, key:'', busy:false};
+const CONV = {state:'idle', err:'', py:null, meta:null, ready:null, opts:{target:'demo', sample:true, split:false}, result:null, key:'', busy:false};
 function loadScript(src) { return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('Could not load ' + src)); document.head.appendChild(s); }); }
 // The artifact host does not serve .zip files, so Python's standard library ships as base64 JSON
 // and is handed to Pyodide through a fetch shim for that one URL.
@@ -1715,7 +1715,7 @@ function convHtml() {
   const o = CONV.opts, r = CONV.result;
   const opt = `<div class="convopts">
       <div class="fld"><span class="lbl">Target</span><div class="seg"><button type="button" class="segb${o.target === 'demo' ? ' on' : ''}" data-copt="target" data-val="demo">NIST demo server</button><button type="button" class="segb${o.target === 'production' ? ' on' : ''}" data-copt="target" data-val="production">Production</button></div></div>
-      <label class="fld chk"><input type="checkbox" data-copt="sample"${o.sample ? ' checked' : ''}> Sample session (isSample: true, the server returns expected answers)</label>
+      <label class="fld chk"><input type="checkbox" data-copt="sample"${o.sample ? ' checked' : ''}> Sample session (isSample: true): the server sends the expected answers with the test vectors. acvpproxy --request-json sends this setting unchanged.</label>
       <label class="fld chk"><input type="checkbox" data-copt="split"${o.split ? ' checked' : ''}> Split full KAS into SSC + KDA + KC (IG D.F)</label></div>`;
   let st;
   if (CONV.state === 'loading' || CONV.busy) st = `<p class="cstat busy">${CONV.state === 'loading' ? 'Loading the converter (first time takes a few seconds): ' + esc(CONV.step || '') : 'Converting…'}</p>`;
